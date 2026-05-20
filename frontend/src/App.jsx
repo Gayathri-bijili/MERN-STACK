@@ -6,6 +6,8 @@ import Contact from "./Pages/Contact";
 import Service from "./Pages/Service";
 import Parent from "./components/Parent";
 import Counter from './Components/Counter';
+import Signup from './assets/auth/Signup';
+
 const App=()=>{
   return(
     <>
@@ -20,6 +22,7 @@ const App=()=>{
       <Service />
       <Parent /> 
       <Counter />
+      <Signup />
     </>
   )
 }
